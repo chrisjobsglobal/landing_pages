@@ -1,0 +1,9 @@
+export { Navbar } from "./Navbar";
+export { Hero } from "./Hero";
+export { ScienceSection } from "./ScienceSection";
+export { HowItWorks } from "./HowItWorks";
+export { Benefits } from "./Benefits";
+export { Ingredients } from "./Ingredients";
+export { Reviews } from "./Reviews";
+export { CTASection } from "./CTASection";
+export { Footer } from "./Footer";
